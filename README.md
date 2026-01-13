@@ -1,1 +1,2 @@
-# practice-github
+# Practice Repo
+Learning GitHub step by step.
